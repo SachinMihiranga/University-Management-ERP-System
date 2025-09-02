@@ -1,0 +1,70 @@
+.course-list-container {
+  margin-top: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.course-list-title {
+  font-weight: 700;
+  font-size: 1.8rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #2c3e50;
+}
+
+.add-course-btn {
+  background-color: #3498db;
+  border: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.add-course-btn:hover {
+  background-color: #2980b9;
+}
+
+.course-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.course-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #34495e;
+}
+
+.course-description {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}
+
+.edit-btn {
+  background-color: #c8a2c8;
+  border: none;
+  font-weight: 600;
+}
+
+.edit-btn:hover {
+  background-color: #b191b1;
+}
+
+.delete-btn {
+  background-color: #ff9999;
+  border: none;
+  font-weight: 600;
+}
+
+.delete-btn:hover {
+  background-color: #ff8080;
+}
+
+.empty-card {
+  border: 2px dashed #bdc3c7;
+  border-radius: 12px;
+  padding: 40px;
+}

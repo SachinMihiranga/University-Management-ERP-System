@@ -1,0 +1,63 @@
+.student-list-container {
+  margin-top: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.student-list-title {
+  font-weight: 700;
+  font-size: 1.8rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #2c3e50;
+}
+
+.add-student-btn {
+  background-color: #27ae60;
+  border: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.add-student-btn:hover {
+  background-color: #219150;
+}
+
+.student-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.student-table th {
+  background-color: #f4f6f7;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.student-table td {
+  vertical-align: middle;
+}
+
+.edit-btn {
+  background-color: #c8a2c8;
+  border: none;
+  font-weight: 600;
+}
+
+.edit-btn:hover {
+  background-color: #b191b1;
+}
+
+.delete-btn {
+  background-color: #ff9999;
+  border: none;
+  font-weight: 600;
+}
+
+.delete-btn:hover {
+  background-color: #ff8080;
+}

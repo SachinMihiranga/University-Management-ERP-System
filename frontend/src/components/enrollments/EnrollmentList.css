@@ -1,0 +1,87 @@
+.enrollment-list-container {
+  max-width: 1300px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Title */
+.enrollment-list-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* Table */
+.enrollment-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.enrollment-table th,
+.enrollment-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.enrollment-table th {
+  background-color: #f4f6f7;
+  font-weight: 600;
+  color: #2c3e50;
+  cursor: pointer;
+}
+
+.enrollment-table td {
+  vertical-align: middle;
+}
+
+.enrollment-table tr:hover {
+  background-color: #f9fbfd;
+  transition: 0.2s;
+}
+
+/* Buttons */
+.enrollment-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+/* Edit button */
+.enrollment-btn.edit {
+  background-color: #c8a2c8;
+  color: #fff;
+}
+
+.enrollment-btn.edit:hover {
+  background-color: #b191b1;
+}
+
+/* Delete button */
+.enrollment-btn.delete {
+  background-color: #ff9999;
+  color: #fff;
+}
+
+.enrollment-btn.delete:hover {
+  background-color: #ff8080;
+}
+
+/* Empty state */
+.enrollment-empty {
+  text-align: center;
+  color: #777;
+  padding: 20px;
+  font-size: 1rem;
+}
